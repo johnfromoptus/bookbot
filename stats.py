@@ -1,5 +1,5 @@
 def get_word_count(text):
-    return len(text)
+    return len(text.split())
 
 def get_char_count(text):
     character_dict = {}

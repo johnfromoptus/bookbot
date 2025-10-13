@@ -6,14 +6,13 @@ def main():
     word_count = get_word_count(text)
     character_count = get_char_count(text)
     sorted_dicts = character_sort(character_count)
-    # print(f"Found {word_count} total words")
-    # print(character_count)
     print(f"""
 ============ BOOKBOT ============
 Analyzing book found at books/frankenstein.txt...
 ----------- Word Count ----------
 Found {word_count} total words
 --------- Character Count -------""")
+
     for char_dict in sorted_dicts:
         if char_dict['name'].isalpha():
             print(f"{char_dict['name']}: {char_dict['num']}")
